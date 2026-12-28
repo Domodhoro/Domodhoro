@@ -38,18 +38,6 @@ int main(int argc, const char* argv[]) {
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=domodhoro&show_icons=true&theme=dark&bg_color=07110B&title_color=00FF55&icon_color=00FF55&text_color=FFFFFF&border_color=174D2C&hide_border=false"/>
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=domodhoro&layout=compact&langs_count=8&theme=dark&bg_color=07110B&title_color=00FF55&text_color=FFFFFF&border_color=174D2C"/>
-
-</div>
-
----
-
 ## 🎯 Interesses atuais
 
 <div align="center">
