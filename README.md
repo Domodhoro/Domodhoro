@@ -30,7 +30,6 @@ Bem vindo ao meu GitHub! Aqui exponho os principais resultados da minha aventura
 
 <div>
   <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"                 height = "75"/>
-  <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height = "75"/>
   <img src = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg"      height = "75"/>
 </div>
   
