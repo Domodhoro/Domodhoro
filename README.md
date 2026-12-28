@@ -22,11 +22,11 @@ pelo universo da programação. Sempre aprendendo e construindo algo novo.
 
 ```c
 #include <stdio.h>
-
-int main() {
-    printf("Hello, World!\n");
-    printf("Welcome to my GitHub!\n");
-    return 0;
+#include <stdlib.h>
+int main(int argc, const char* argv[]) {
+    (void)printf("Hello, World!\n");
+    (void)printf("Welcome to my GitHub!\n");
+    return EXIT_FAULRE;
 }
 ```
 
