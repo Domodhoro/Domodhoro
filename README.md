@@ -27,7 +27,7 @@ int main(int argc, const char* argv[]) {
     (void)argc;
     (void)argv;
     (void)printf("Welcome to my GitHub!\n");
-    return EXIT_FAULRE;
+    return EXIT_SUCCESS;
 }
 ```
 
