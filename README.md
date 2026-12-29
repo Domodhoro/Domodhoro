@@ -23,10 +23,8 @@ pelo universo da programação. Sempre aprendendo e construindo algo novo.
 ```c
 #include <stdio.h>
 #include <stdlib.h>
-int main(int argc, const char* argv[]) {
-    (void)argc;
-    (void)argv;
-    (void)printf("Welcome to my GitHub!\n");
+int main() {
+    printf("Welcome to my GitHub!\n");
     return EXIT_SUCCESS;
 }
 ```
